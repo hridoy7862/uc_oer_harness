@@ -1,0 +1,23 @@
+# Vivado and XSIM generated files
+.sim/
+.cache/
+.hw/
+.ip_user_files/
+*.jou
+*.str
+
+# Compiled simulation outputs
+xsim.dir/
+*.wdb
+*.vcd
+*.pb
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor files
+*.swp
+*~
+
+# Generated reports and temporary results

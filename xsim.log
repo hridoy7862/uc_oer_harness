@@ -1,0 +1,96 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sat Nov 28 22:36:35 2026
+# Process ID         : 551359
+# Current directory  : /home/reajul/Desktop/uc_oer_harness
+# Command line       : xsim -mode tcl -source {xsim.dir/uc_sim/xsim_script.tcl}
+# Log file           : /home/reajul/Desktop/uc_oer_harness/xsim.log
+# Journal file       : /home/reajul/Desktop/uc_oer_harness/xsim.jou
+# Running On         : vlsi-vivado
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : Intel(R) Core(TM) i5-10400 CPU @ 2.90GHz
+# CPU Frequency      : 3999.843 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 41875 MB
+# Swap memory        : 27648 MB
+# Total Virtual      : 69524 MB
+# Available Virtual  : 42410 MB
+#-----------------------------------------------------------
+source xsim.dir/uc_sim/xsim_script.tcl
+# xsim {uc_sim} -testplusarg KEYFILE=work/keys.hex -testplusarg NRAND=0 -testplusarg EXHAUSTIVE=1 -testplusarg RESULTS=work/uc_results.csv -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO /tools/2025.2/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test uc_oer_test...
+UVM_INFO tb/uc_test.sv(36) @ 0: uvm_test_top [TEST] loaded 20 keys (KEYW=244) from work/keys.hex; exhaustive=1 nrand=0
+UVM_INFO /tools/2025.2/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO /tools/2025.2/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 25795000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO tb/uc_coverage.sv(29) @ 25795000: uvm_test_top.env.cov [COV] IO functional coverage = 68.75%
+UVM_INFO tb/uc_scoreboard.sv(103) @ 25795000: uvm_test_top.env.scb [UCSCB] =============== UC KEY EVALUATION (functional vs bit-accuracy) ===============
+UVM_INFO tb/uc_scoreboard.sv(104) @ 25795000: uvm_test_top.env.scb [UCSCB]  id   vectors  mism_vec       OER       HD   key_bit_acc  verdict
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]   0       128         0  0.000000 0.000000     1.0000    EQUIVALENT_EXHAUSTIVE
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]   1       128         0  0.000000 0.000000     0.7910    EQUIVALENT_EXHAUSTIVE
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]   2       128         0  0.000000 0.000000     0.8115    EQUIVALENT_EXHAUSTIVE
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]   3       128         0  0.000000 0.000000     0.7992    EQUIVALENT_EXHAUSTIVE
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]   4       128         0  0.000000 0.000000     0.9959    EQUIVALENT_EXHAUSTIVE
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]   5       128       106  0.828125 47571795968.207031     0.9959    NOT_EQUIVALENT
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]   6       128        22  0.171875 2122317824.093750     0.9959    NOT_EQUIVALENT
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]   7       128        46  0.359375 9068085248.179688     0.9590    NOT_EQUIVALENT
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]   8       128         8  0.062500 301989888.031250     0.9959    NOT_EQUIVALENT
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]   9       128         0  0.000000 0.000000     0.9918    EQUIVALENT_EXHAUSTIVE
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]  10       128        56  0.437500 13388218368.175781     0.9836    NOT_EQUIVALENT
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]  11       128        82  0.640625 28546433024.203125     0.9672    NOT_EQUIVALENT
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]  12       128       118  0.921875 58896416768.562500     0.9344    NOT_EQUIVALENT
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]  13       128       122  0.953125 62939725824.453125     0.8689    NOT_EQUIVALENT
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]  14       128       128  1.000000 69256347648.460938     0.7377    NOT_EQUIVALENT
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]  15       128       128  1.000000 69256347648.546875     0.5000    NOT_EQUIVALENT
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]  16       128       121  0.945312 61916315648.421875     0.5205    NOT_EQUIVALENT
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]  17       128       110  0.859375 51212451840.449219     0.4713    NOT_EQUIVALENT
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]  18       128       128  1.000000 69256347648.382812     0.7295    NOT_EQUIVALENT
+UVM_INFO tb/uc_scoreboard.sv(118) @ 25795000: uvm_test_top.env.scb [UCSCB]  19       128       128  1.000000 69256347648.460938     0.2705    NOT_EQUIVALENT
+UVM_INFO tb/uc_scoreboard.sv(131) @ 25795000: uvm_test_top.env.scb [UCSCB] results written to work/uc_results.csv
+UVM_INFO /tools/2025.2/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 25795000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   29
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[COV]     1
+[RNTST]     1
+[TEST]     1
+[TEST_DONE]     1
+[UCSCB]    23
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+$finish called at time : 25795 ns : File "/tools/2025.2/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+exit
+INFO: xsimkernel Simulation Memory Usage: 306532 KB (Peak: 350992 KB), Simulation CPU Usage: 1400 ms
+INFO: [Common 17-206] Exiting xsim at Sat Nov 28 22:36:39 2026...

@@ -1,0 +1,7 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/reajul/Desktop/uc_oer_harness/rtl/uc_params_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/reajul/Desktop/uc_oer_harness/rtl/uc_fabric.sv" into library work
+INFO: [VRFC 10-311] analyzing module uc_fabric
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/reajul/Desktop/uc_oer_harness/tb/uc_if.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/reajul/Desktop/uc_oer_harness/tb/uc_tb_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/reajul/Desktop/uc_oer_harness/tb/uc_tb_top.sv" into library work
+INFO: [VRFC 10-311] analyzing module uc_tb_top
